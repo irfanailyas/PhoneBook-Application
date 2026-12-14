@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhoneBook Application</title>
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container-fluid p-0">
+
+        <!-- HEADER -->
+        <header class="app-header bg-secondary p-5 rounded text-center w-100">
+
+            <h1 class="text-dark">
+                PhoneBook Web Application
+            </h1>
+
+        </header>
+
+
+        <!-- NAVIGATION BAR -->
+        <nav class="navbar navbar-expand-lg bg-light px-3">
+
+            <div class="container-fluid ">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link text-dark">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#contactForm" class="nav-link text-dark">
+                            Add Contact
+                        </a>
+                    </li>
+
+                    
+
+                </ul>
+
+
+                <!-- SEARCH FORM -->
+                <form class="d-flex" id="searchForm">
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        class="form-control me-2"
+                        placeholder="Search by name, phone or email"
+                        aria-label="Search">
+
+                    <button type="submit" class="btn btn-outline-success">
+                        Search
+                    </button>
+
+                </form>
+
+            </div>
+
+        </nav>
+
+
+        <!-- MAIN CONTENT -->
+        <div class="container-fluid px-3">
+
+
+            <!-- ADD CONTACT FORM -->
+            <div class="card p-4 mt-4 mb-4">
+
+                <h3 id="formTitle">Add New Contact</h3>
+
+                <form id="contactForm">
+
+                    <input type="hidden" id="contactId">
+
+
+                    <!-- FIRST NAME -->
+                    <div class="mb-3">
+
+                        <label for="firstName" class="form-label">
+                            First Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="firstName"
+                            class="form-control"
+                            placeholder="Enter first name"
+                            required>
+
+                    </div>
+
+
+                    <!-- LAST NAME -->
+                    <div class="mb-3">
+
+                        <label for="lastName" class="form-label">
+                            Last Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="lastName"
+                            class="form-control"
+                            placeholder="Enter last name"
+                            required>
+
+                    </div>
+
+
+                    <!-- PHONE NUMBER -->
+                    <div class="mb-3">
+
+                        <label for="phone" class="form-label">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            class="form-control"
+                            placeholder="Enter phone number"
+                            required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="mb-3">
+
+                        <label for="email" class="form-label">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            class="form-control"
+                            placeholder="Enter email address">
+
+                    </div>
+
+
+                    <!-- BUTTONS -->
+                    <button type="submit" id="saveButton"
+                        class="btn btn-primary">
+
+                        Save Contact
+
+                    </button>
+
+                    <button type="button" id="cancelButton"
+                        class="btn btn-secondary" hidden>
+
+                        Cancel
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- CONTACT TABLE -->
+            <div class="table-responsive mt-3" id="home">
+
+                <table class="table table-hover align-middle">
+
+                    <thead>
+
+                        <tr>
+                            <th>#</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Phone No</th>
+                            <th>E-mail</th>
+                            <th>Edit</th>
+                            <th>Delete</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="contactsTableBody">
+
+                        <!-- Contacts displayed using JavaScript -->
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+            <nav aria-label="Contact pages">
+
+                <ul class="pagination justify-content-center"
+                    id="pagination">
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
